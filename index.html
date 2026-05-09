@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- LEFT PANEL -->
+        <div class="weather-input">
+
+            <h2>Weather Dashboard</h2>
+
+            <div class="input-group">
+                <input type="text" id="user_location" placeholder="Enter city name">
+                <button onclick="findUserLocation()" class="search-btn">Search</button>
+
+                <button id="clear-btn">Clear</button>
+            </div>
+
+            <p id="error-msg"></p>
+
+            <select class="converter" id="converter">
+                <option>°C</option>
+                <option>°F</option>
+            </select>
+
+            <div class="weather-icon"></div>
+            <h2 class="temperature"></h2>
+            <div class="feelslike"></div>
+            <div class="description"></div>
+            <hr>
+            <div class="date"></div>
+            <div class="city"></div>
+
+            <!-- SEARCH HISTORY -->
+            <div class="history">
+                <h3>Search History</h3>
+                <ul id="history-list"></ul>
+                <button onclick="clearHistory()" class="clear-btn">Clear Search History</button>
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="weather-output">
+
+            <h2 class="heading">Today Highlights</h2>
+
+            <div class="highlights">
+                <div>
+                    <p>Humidity</p>
+                    <h1 id="h_value">--</h1>
+                </div>
+
+                <div>
+                    <p>Wind Speed</p>
+                    <h1 id="w_value">--</h1>
+                </div>
+
+                <div>
+                    <p>Clouds</p>
+                    <h1 id="c_value">--</h1>
+                </div>
+
+                <div> 
+                    <p>Precipitation</p> 
+                    <h1 id="precip_value"></h1> 
+                </div> 
+                
+                <div> 
+                    <p>visibility</p> 
+                    <h1 id="v_value"></h1> 
+                </div>
+
+                <div>
+                    <p>Pressure</p>
+                    <h1 id="p_value">--</h1>
+                </div>
+            </div>
+
+            <h2 class="heading">5-Day Forecast</h2>
+            <div id="forecast" class="forecast"></div>
+
+        </div>
+
+    </div>
+</body>
+</html>

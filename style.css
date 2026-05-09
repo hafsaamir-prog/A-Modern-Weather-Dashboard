@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #db85d4 0%, #ffac68 100%);
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    height: 90vh;
+}
+
+.weather-input {
+    width: 40%;
+    background-color: #b3698e;
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+
+    height: 100%;       
+    overflow-y: auto;    
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.search-btn{
+    padding: 10px;
+    border: none;
+    background: #694099;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.search-btn:hover {
+    background: #a0557a;
+    color: white;
+}
+
+#error-msg {
+    color: yellow;
+    font-size: 14px;
+}
+
+.weather-icon {
+    height: 120px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.temperature {
+    font-size: 3rem;
+    text-align: center;
+}
+
+/* HISTORY */
+.history ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.history li {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.history li:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.clear-btn {
+    margin-top: 0px;
+    border: none;
+    cursor: pointer;
+    background: #df6806;
+    border-radius: 6px;
+}
+
+/* RIGHT PANEL */
+.weather-output {
+    width: 70%;
+    padding: 20px;
+}
+.forecast img {
+    width: 60px;
+    height: 60px;
+}
+
+.highlights i {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+.weather-icon {
+    height: 120px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.forecast img {
+    width: 60px;
+    height: 60px;
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.highlights div, .forecast div {
+    background: rgb(84, 170, 102);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.highlights div:hover, .forecast div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
